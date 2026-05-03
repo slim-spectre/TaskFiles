@@ -1,0 +1,56 @@
+﻿<Window x:Class="TaskPro2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TaskPro2"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        
+        <TextBox 
+            Grid.Row="0"
+            Width="250" 
+            Height="35"
+            Margin="10"
+            Text="Enter your source with files"
+            x:Name="textForSource"
+            FontSize="14"/>
+        
+        <TextBox 
+            Grid.Row="1"
+            Width="250" 
+            Height="35"
+            Margin="10"
+            Text="Enter your destination"
+            x:Name="textForDestination"
+            FontSize="14"/>
+        
+        <Button
+            Grid.Row="2"
+            Width="150"
+            Height="40"
+            Margin="10"
+            Click="Button_Click"
+            x:Name="buttonClick"
+            HorizontalAlignment="Center">
+            Start the analitic
+        </Button>
+        
+        <TextBlock 
+            Grid.Row="3"
+            Text="Here will be some zvit"
+            FontSize="16"
+            x:Name="textBlock"
+            Margin="10"/>
+        
+        
+    </Grid>
+</Window>
